@@ -1,0 +1,11 @@
+
+
+c:\Users\hp\OneDrive\documents\bov\.venv\Scripts\python.exe -m pip install pandas numpy scipy scikit-learn
+c:\Users\hp\OneDrive\documents\bov\.venv\Scripts\python.exe c:\Users\hp\OneDrive\documents\bov\cli_safe_pathfinder.py
+
+
+
+
+& .\.venv\Scripts\Activate.ps1
+python -m pip install pandas numpy scipy scikit-learn
+python .\cli_safe_pathfinder.py
